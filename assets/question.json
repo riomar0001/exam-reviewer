@@ -1,0 +1,1090 @@
+[
+  {
+    "questionText": "<p><span style=\"color: #3a3a3a\">Why is software difficult to build ?</span></p><br>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Lack of monitoring</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Controlled changes</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Lack of reusability</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\"> All of the mentioned</span></p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p>Who decides on the order of the items in the Product Backlog?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>All of them together</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>The Development Team</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>The Product Owner</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>The Scrum Master</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>Which of the following is a characteristic of high-quality software construction?</p><br>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>The code is difficult to read but performs well</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>The software is written with no consideration for scalability</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>The code is well-documented, efficient, and follows best practices</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>The software does not undergo testing</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: #3a3a3a\">Which of the following is a software process?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Configuration and management</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Business modeling</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Analysis and design</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">All of the mentioned</span></p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: black\">There is no one in a Scrum Team called “Project Manager”.</span></p><br>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>False</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>True</p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p>Which testing method involves testing individual components of a software system?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Unit Testing</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>System Testing</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Acceptance Testing</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Integration Testing</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: #3a3a3a\">Which of the following lasts for the duration of the project and covers the development process?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Taking corrective actions when needed</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">All of the mentioned</span></p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Providing information on the development process in terms of metrics</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Monitoring all key parameters like cost, schedule, risks</span></p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>The Product Owner has the authority to replace an item in the Sprint Backlog </p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>False</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>True</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>What does the SOLID principle in software development promote?</p><br>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Designing maintainable, scalable, and well-structured code</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>Writing large monolithic codebases</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Avoiding object-oriented programming</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Creating software that is difficult to modify</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>What does \"code smell\" refer to?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>An indication of potential problems in the code structure</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>A programming error that crashes the system</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>A perfectly written code segment</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>A syntax error in the code</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>Which of the following is an example of a software construction principle?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Use as many global variables as possible</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Write code once and never test it</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Code first, then plan later</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Follow coding standards and guidelines</p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p>What is the advantage of using Continuous Integration (CI) in software construction?</p><br>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>It replaces the need for software testing</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>It slows down development to focus on debugging</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>It forces all developers to work on the same machine</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>It allows multiple developers to integrate their code frequently and detect issues early</p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: black\">How much should Development Team work on a specific Product Backlog item?&nbsp;</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: black\">Until the QC/QA formally accepts it</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: black\">Until the Product Owner accepts it</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: black\">Until it is potentially releasable</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: black\">As much as needs to be done based on the definition of done.</span></p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p><span style=\"color: black\">&nbsp;Until the customer accepts&nbsp;it</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #000000\">As much as&nbsp;we have time in the&nbsp;Sprint </span></p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: #3a3a3a\">What is group with the responsibility for reviewing and approving changes to baselines?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Baseline</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Configuration</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Software Configuration Item</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Configuration Control Board</span></p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p>Which of the following is an opportunity to inspect and adapt (multiple answers) ?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Scrum Planning</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Scrum Retrospective </p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>Scrum Review</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>Daily Scrum</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: #3a3a3a\">Which of the following is not a conflict in software development team?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Graphics issues</span></p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Versions</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Shared and common code</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Simultaneous updates</span></p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>What is a software framework?</p><br>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>A coding style guide</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>A method for debugging software</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>A set of tools and libraries that provide a structure for software development</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>A programming language</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>A Scrum master has a list of open impediments which is growing without proper resolutions. The Scrum master consults with the Development Team on the problem. Is it right?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>A Development team is not only responsible for specialist activities, but also on management activities.</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Yes</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>No</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>Even though the Scrum Team is following the Scrum framework entirely and their project is going well, the organization as a whole does not have a good understanding of Scrum, which makes some troubles for the Scrum Team. Who should try to fix it?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>The Development Team </p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>The Scrum Master</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>A subset of the Development Team assigned to this task </p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>The Product Owner</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>Which of the following is a best practice when writing modular code?</p><br>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Ignoring code duplication</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Keeping functions focused on a single task</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>Using global variables extensively</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Writing functions that perform multiple unrelated tasks</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>What is an advantage of modular programming?</p><br>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>It discourages code organization</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p> It allows for reusability and easier maintenance</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>It increases code redundancy</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>It makes debugging more difficult</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>Which of the following should be cross-functional?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Development Team</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>Scrum Master</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>All of the above</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Product Owner</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>A Development team realizes that it has over committed itself for a Sprint, and it's needed to have a meeting to review and adjust the Sprint work. Who should attend this meeting?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>The Development Team and the Scrum Master</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>The Development Team and the Product Owner</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>All three roles</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>The Product Owner and the Scrum Master</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Only the Development Team </p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Only the Product Owner</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Only the Scrum Master</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>When is a Sprint is cancelled?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>When priorities change in the product backlog, in a way that Sprint backlog items are no longer the highest ones </p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>When we realize that we cannot deliver all of the Sprint backlog items</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>When the Product Owner determines that it makes no sense to finish the Sprint</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>When Scrum master realizes that the Scrum framework is not followed entirely when there are extreme changes in the Product backlog, or some other things happen and the Product Owner realizes that it makes no sense to finish the Sprint so as defined in the Sprint backlog, s/he has the authority to cancel the Sprint.&nbsp;&nbsp;</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>The scrum team has decided to use three week-long Sprints. How long should their Daily Scrum meetings take?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>15 minutes</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>5 minutes</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>11 minutes</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>20 minutes</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: #3a3a3a\">What is one or more software configuration items that have been formally reviewed and agreed upon and serve as a basis for further development?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">All of the mentioned</span></p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Configuration</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Software</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Baseline</span></p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: #3a3a3a\">What is a collection of software elements treated as a unit for the purposes of SCM?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Configuration Control Board</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Baseline</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Software Configuration Item</span></p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Configuration</span></p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: #3a3a3a\">Which of the following is not a part of Software Configuration Management Basics?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Version</span></p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Status Accounting</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Identification</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Auditing and Reviewing</span></p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: #3a3a3a\">What is a specific instance of a baseline or configuration item?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Status Accounting</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Configuration</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Software</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Version</span></p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p>What does the Development team do in the first Sprint?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Deliver an increment of potentially shippable functionality </p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>Prepare a high-level plan for the whole project </p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Fully plan for thew whole project in detail</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>What is the purpose of version control in software construction?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>To delete previous versions of code</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>To keep track of code changes and collaborate efficiently</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>To randomly modify the codebase</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>To slow down the development process</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: black\">How long is a Sprint Review in a one month Sprint?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>1 hour</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>8 hours</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>2 hours</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>It is not time-boxed (as long as needed)</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>4 hours</p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p>What is the main goal of software construction?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>To create software with as many features as possible</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>To write and verify software code that meets design specifications and requirements</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>To focus only on coding, ignoring design and testing</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>To create documentation before writing code</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: black\">When is a Sprint over?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: black\">When the Product Owner&nbsp;says so.</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>When the time-box expires</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p><span style=\"color: black\">When the Scrum Master&nbsp;Says so</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: black\">When the Sprint Backlog&nbsp;is all developed Sprint is a time-boxed event, during which we&nbsp;try to deliver the Sprint &nbsp;</span></p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>Each Sprint backlog item should be owned by a member of the Development team.</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>True</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>False</p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p>Which of the following is NOT a key activity in software construction?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Detailed design</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Project budgeting</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>Coding</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Debugging</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: #3a3a3a\">What is validating the completeness of a product?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Status Accounting</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Software</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Identification</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Auditing and Reviewing</span></p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: #3a3a3a\">Which of the following is not a typical environment in communication facilitation?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Multiple fests</span></p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Multiple teams</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Multiple user groups</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Multiple locations</span></p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>What is the purpose of code review in software construction?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>To catch errors, improve code quality, and share knowledge</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>To replace automated testing</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>To slow down the development process</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>A) To criticize developers</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: #3a3a3a\">Which of the following is not included in Issues Meetings?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Discussion with business</span></p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Regular schedule of meeting</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Attendance</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: #3a3a3a\">Issues gathered the day before</span></p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: black\">How a Product Backlog should be&nbsp;ordered?</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Based on the value of the items</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p><span style=\"color: black\">Based on the float of the&nbsp;items</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: black\">Based on the relationship among items</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: black\">Based on the risk of the&nbsp;items</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: black\">Based on the size of&nbsp;the items</span></p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>A CEO asks the Development team to add a new item to the Sprint. What should the Development team do in response?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Add the item to the product backlog</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Add the item to the Sprint </p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Replace an item of the Sprint with the new one</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Refer to the product owner</p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p>What is a software design pattern?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>A repetitive bug in the code</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>A general reusable solution to a common problem in software design</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>A programming language</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>A step-by-step guide for writing code</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>A representative of the customer has asked the Development Team to adda very important item to an ongoing Sprint. What should they do?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Refuse it, because they are in the middle of the Sprint</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Accept it only if they are willing to ask for it formally</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Refer the representative to the Scrum Master to discuss it </p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Refer the representative to the Product Owner to discuss it</p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p>What is an essential principle of writing maintainable code?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Avoiding comments to reduce file size</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Using meaningful variable and function names</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>Hardcoding all values</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Writing long, complex functions</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: #3a3a3a\">&nbsp;In many settings, PM is a center of communication hub</span></p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>False</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>True</p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p>What is defensive programming?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Ignoring edge cases to keep the code simple</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Adding excessive error handling even for unlikely cases</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Writing code that anticipates and handles possible errors or misuse</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p>Writing code with maximum performance and no concern for errors</p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p><span style=\"color: black\">Which of the following are roles in&nbsp;a Scrum Team (multiple answers)?</span></p><p><span style=\"color: black\">&nbsp;</span></p><br>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p><span style=\"color: black\">Project Manager, Executive, Development Team</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p><span style=\"color: black\">Customer, Project Manager, Executive</span></p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Development Team, Product Owner, Scrum Master</p>",
+        "correctAnswer": true
+      },
+      {
+        "rawText": "<p><span style=\"color: black\">Project Manager, Customer, Quality Assurance</span></p>",
+        "correctAnswer": false
+      }
+    ]
+  },
+  {
+    "questionText": "<p>Which of the following is the main responsibility of the Product Owner?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Directing a development team</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Managing the development team</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Managing the project </p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Maintaining the product backlog</p>",
+        "correctAnswer": true
+      }
+    ]
+  },
+  {
+    "questionText": "<p>Which of the following is an example of a code refactoring practice?</p>",
+    "image_file_name": null,
+    "answers": [
+      {
+        "rawText": "<p>Rewriting an entire system from scratch</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Adding unnecessary complexity to the code</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Deleting all comments to reduce file size</p>",
+        "correctAnswer": false
+      },
+      {
+        "rawText": "<p>Improving code structure without changing its behavior</p>",
+        "correctAnswer": true
+      }
+    ]
+  }
+]
