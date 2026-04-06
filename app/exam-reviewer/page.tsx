@@ -68,6 +68,17 @@ function pickQuestions(): SirRandyQuestion[] {
   return shuffle(QUESTIONS).slice(0, TOTAL);
 }
 
+function stripInlineColors(html: string): string {
+  return html.replace(/(<[^>]+)style="([^"]*)"/gi, (match, tag, style) => {
+    const cleaned = style
+      .split(";")
+      .filter((rule: string) => !rule.trim().toLowerCase().startsWith("color"))
+      .join(";")
+      .trim();
+    return cleaned ? `${tag}style="${cleaned}"` : tag;
+  });
+}
+
 function formatTime(s: number): string {
   const m = Math.floor(s / 60)
     .toString()
@@ -256,7 +267,7 @@ function QuizScreen({ questions, onFinish }: QuizScreenProps) {
 
             <div
               className="text-sm leading-relaxed md:text-base prose prose-sm md:prose-base dark:prose-invert max-w-none [&>p]:m-0"
-              dangerouslySetInnerHTML={{ __html: q.questionText }}
+              dangerouslySetInnerHTML={{ __html: stripInlineColors(q.questionText) }}
             />
 
             {q.image_file_name && (
@@ -363,7 +374,7 @@ function QuizScreen({ questions, onFinish }: QuizScreenProps) {
 
                   <div
                     className="flex-1 text-xs md:text-sm leading-relaxed prose prose-sm dark:prose-invert max-w-none [&>p]:m-0"
-                    dangerouslySetInnerHTML={{ __html: ans.rawText }}
+                    dangerouslySetInnerHTML={{ __html: stripInlineColors(ans.rawText) }}
                   />
 
                   {confirmed && isCorrect && (
@@ -525,7 +536,7 @@ function ResultScreen({
                     <CardContent className="space-y-3 py-4">
                       <div
                         className="text-sm leading-relaxed text-foreground/90 prose prose-sm dark:prose-invert max-w-none [&>p]:m-0"
-                        dangerouslySetInnerHTML={{ __html: q.questionText }}
+                        dangerouslySetInnerHTML={{ __html: stripInlineColors(q.questionText) }}
                       />
 
                       {q.image_file_name && (
@@ -555,7 +566,7 @@ function ResultScreen({
                               <div
                                 className="prose prose-sm dark:prose-invert max-w-none [&>p]:m-0 inline"
                                 dangerouslySetInnerHTML={{
-                                  __html: q.answers[ci].rawText,
+                                  __html: stripInlineColors(q.answers[ci].rawText),
                                 }}
                               />
                             </li>
