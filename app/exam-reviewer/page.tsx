@@ -594,7 +594,7 @@ function ResultScreen({
                                 <div
                                   className="prose prose-sm dark:prose-invert max-w-none [&>p]:m-0 inline"
                                   dangerouslySetInnerHTML={{
-                                    __html: q.answers[si].rawText,
+                                    __html: stripInlineColors(q.answers[si].rawText),
                                   }}
                                 />
                               </li>
