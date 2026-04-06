@@ -21,6 +21,17 @@ type SirRandyQuestion = {
 
 const QUESTIONS = questionData as SirRandyQuestion[];
 
+function stripInlineColors(html: string): string {
+  return html.replace(/(<[^>]+)style="([^"]*)"/gi, (match, tag, style) => {
+    const cleaned = style
+      .split(";")
+      .filter((rule: string) => !rule.trim().toLowerCase().startsWith("color"))
+      .join(";")
+      .trim();
+    return cleaned ? `${tag}style="${cleaned}"` : tag;
+  });
+}
+
 export default function SirRandyAnswersPage() {
   return (
     <div className="min-h-screen bg-background px-4 py-6 md:py-10">
@@ -63,7 +74,7 @@ export default function SirRandyAnswersPage() {
 
                   <div
                     className="text-sm leading-relaxed md:text-base prose prose-sm md:prose-base dark:prose-invert max-w-none [&>p]:m-0"
-                    dangerouslySetInnerHTML={{ __html: q.questionText }}
+                    dangerouslySetInnerHTML={{ __html: stripInlineColors(q.questionText) }}
                   />
 
                   {q.image_file_name && (
@@ -105,7 +116,7 @@ export default function SirRandyAnswersPage() {
                         </div>
                         <div
                           className="flex-1 leading-relaxed prose prose-sm dark:prose-invert max-w-none [&>p]:m-0"
-                          dangerouslySetInnerHTML={{ __html: ans.rawText }}
+                          dangerouslySetInnerHTML={{ __html: stripInlineColors(ans.rawText) }}
                         />
                       </div>
                     );
