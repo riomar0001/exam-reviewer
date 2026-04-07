@@ -555,7 +555,7 @@
     "answers": [
       {
         "rawText": "<p><span style=\"color: #3a3a3a\">All of the mentioned</span></p>",
-        "correctAnswer": true
+        "correctAnswer": false
       },
       {
         "rawText": "<p><span style=\"color: #3a3a3a\">Configuration</span></p>",
