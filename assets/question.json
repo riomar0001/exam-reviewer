@@ -257,7 +257,7 @@
       },
       {
         "rawText": "<p><span style=\"color: black\">Until the Product Owner accepts it</span></p>",
-        "correctAnswer": false
+        "correctAnswer": true
       },
       {
         "rawText": "<p><span style=\"color: black\">Until it is potentially releasable</span></p>",
@@ -265,7 +265,7 @@
       },
       {
         "rawText": "<p><span style=\"color: black\">As much as needs to be done based on the definition of done.</span></p>",
-        "correctAnswer": true
+        "correctAnswer": false
       },
       {
         "rawText": "<p><span style=\"color: black\">&nbsp;Until the customer accepts&nbsp;it</span></p>",
